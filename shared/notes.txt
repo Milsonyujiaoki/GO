@@ -1,0 +1,24 @@
+O go é considerada uma super linguagem criada pelo time do google em 2007 - Ken Thompson, Rob Pike e Robert Griesemer
+
+Surgiu para resolver problemas de:
+
+- Compilação lenta
+- Complexidade Excessiva
+- Dependências difíceis
+- Concorrencia complicada
+- Manutenção do codigo custosa
+
+"Simples como C, mas com recursos modernos"
+
+Princípios
+
+1)Simplicidade        - poucas palavras chaves
+2)Legibilidade        - gera codigos parecidos
+3)Performance         - sem vm, sem interpretador
+4)Concorrencia Nativa - bom para servidores, redes, cloud, sist. distribuídos
+
+- Há presença de garbage collector, portanto nao é preciso dar malloc ou free
+
+- Possuí Ponteiros, mas não possui aritimética de ponteiros
+
+- Possui structs, interfaces, Goroutines(thread leve), scheduler próprio
