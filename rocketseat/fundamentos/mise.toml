@@ -1,0 +1,14 @@
+[tools]
+go = "1.26.4" # Suas ferramentas atuais mudam aqui
+
+[tasks.run]
+description = "Executa o servidor Go principal"
+run = "go run main.go"
+
+[tasks.tidy]
+description = "Sincroniza os módulos do Go"
+run = "go mod tidy"
+
+[tasks.test]
+description = "Executa os testes do projeto"
+run = "go test ./..."
