@@ -1,5 +1,5 @@
 [tools]
-go = "1.26.4" # Suas ferramentas atuais mudam aqui
+go = "1.26.5" # Suas ferramentas atuais mudam aqui
 
 [tasks.run]
 description = "Executa o servidor Go principal"
